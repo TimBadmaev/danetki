@@ -16,7 +16,11 @@
 Откройте `index.html` в браузере, либо запустите `python3 -m http.server 8000` и откройте `http://localhost:8000/`.
 
 ## GitHub Pages
-Публикация через GitHub Actions после push в `main`. **В новом репозитории сначала нужно вручную включить Pages:** Settings → Pages → Build and deployment → Source: GitHub Actions. После этого перезапустить workflow в Actions. Адрес: https://timbadmaev.github.io/danetki/.
+Первичная настройка (один раз): откройте **Settings → Pages → Build and deployment**. Выберите **Source: Deploy from a branch**, затем **Branch: main**, **Folder: /(root)** и нажмите **Save**.
+
+После создания сайта GitHub Pages автоматически публикует изменения из ветки `main` без отдельного workflow. Страница игры: https://timbadmaev.github.io/danetki/.
+
+GitHub Actions запускает отдельную проверку содержимого `tests/validate.py` при изменении кода. Проверка не управляет публикацией.
 
 ## Структура
 - `index.html`: веб-приложение без сборки
