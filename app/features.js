@@ -7,11 +7,11 @@ const v6Get=(k,fall)=>{try{const x=JSON.parse(localStorage.getItem(k));return x?
 const v6Put=(k,obj)=>{try{localStorage.setItem(k,JSON.stringify(obj))}catch(e){}};
 const V6_PACKS=[
  {id:'starter',emoji:'🎉',name:'Начать за 10 минут',desc:'Быстрая разминка без сложных правил',minutes:10,ids:[17,35,61,82,12,49]},
- {id:'company',emoji:'😄',name:'Весёлая компания',desc:'Смешные и неожиданные развязки',minutes:20,ids:[19,34,89,159,226,227,18]},
+ {id:'company',emoji:'😄',name:'Весёлая компания',desc:'Смешные и неожиданные развязки',minutes:20,ids:[19,34,89,159,226,227,157]},
  {id:'detective',emoji:'🕵️',name:'Детективный вечер',desc:'Пропажи, улики и неожиданные версии',minutes:30,ids:[48,49,54,78,150,151,7]},
  {id:'family',emoji:'👨‍👩‍👧',name:'Семейный вечер',desc:'Без мрачных сюжетов и жутких деталей',minutes:20,ids:[17,35,61,66,82,94,99,250]},
  {id:'couple',emoji:'💌',name:'Вдвоём',desc:'Свидания, сюрпризы и тёплые истории',minutes:20,ids:[131,133,135,215,216,217]},
- {id:'mystery',emoji:'🌒',name:'Вечер загадок',desc:'Таинственные события с разумным ответом',minutes:25,ids:[138,139,141,143,144,145,21]},
+ {id:'mystery',emoji:'🌒',name:'Вечер загадок',desc:'Таинственные события с разумным ответом',minutes:25,ids:[138,143,144,145,139,141,21]},
  {id:'expert',emoji:'🧠',name:'Испытание экспертов',desc:'Более трудные задачи и детали',minutes:35,ids:[3,7,11,33,55,62]},
  {id:'season',emoji:'🎬',name:'Тайна кинотеатра',desc:'Бонусный мини-сериал из 5 связанных дел',minutes:25,ids:[276,277,278,279,280]}
 ];

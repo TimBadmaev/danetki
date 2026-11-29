@@ -66,7 +66,7 @@ el('resetAll').addEventListener('click',()=>el('modal').classList.add('on'));el(
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&el('modal').classList.contains('on')){el('modal').classList.remove('on');return}if(!el('game').classList.contains('on')||e.target.matches('input,select,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='1')answer('Да');if(e.key==='2')answer('Нет');if(e.key==='3')answer('Не имеет значения')});
 // Видимая ручная проверка новой версии установленного приложения.
 // sw.js сознательно не лежит в precache, поэтому этот запрос идёт в сеть.
-const APP_CACHE_VERSION='standalone-danetki-v7-20261129';
+const APP_CACHE_VERSION='standalone-danetki-v7-20261129-r2';
 let refreshOnControllerChange=false;
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.addEventListener('controllerchange',()=>{

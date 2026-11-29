@@ -1,5 +1,5 @@
 // Данетки 7.0: независимый офлайн-кэш (обновление не удаляет localStorage).
-const CACHE = 'standalone-danetki-v7-20261129';
+const CACHE = 'standalone-danetki-v7-20261129-r2';
 const ASSETS = ['./', './index.html', './styles/main.css', './data/stories.js',
  './app/core.js', './app/features.js', './app/engagement.js',
  './app/diagnostics.js', './manifest.webmanifest', './icon.svg', './assets/social-card.png'];

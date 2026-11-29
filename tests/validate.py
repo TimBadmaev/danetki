@@ -37,6 +37,15 @@ for match in re.findall(r'''(?:href|src)="(\./[^"#]+)"''',html):
  assert (R/match[2:]).exists(),match
 for part in ['init','index']:
  pass
+# Preset packs must not turn suddenly grim or more difficult and then easy again.
+features=(R/'app/features.js').read_text(encoding='utf8')
+byid={s['id']:s for s in stories}
+for mode, raw in re.findall(r"\\{id:'([^']+)',emoji:.*?,name:.*?,desc:.*?,minutes:\\d+,ids:\\[([^]]+)\\]", features):
+ ids=[int(x) for x in raw.split(',')]
+ levels=[byid[i]['level'] for i in ids]
+ assert levels==sorted(levels), f'Nonprogressive pack: {mode} {levels}'
+ if mode in ('company','family'):
+  assert not any(byid[i]['sensitive'] for i in ids),f'Sensitive plot in {mode}'
 assert len(list((R/'topics').glob('*/index.html')))==11
 assert (R/'topics/index.html').exists()
 print('PASS v7: 280 stable stories, categories, authored JS, PWA, SEO pages, assets and content checks')
