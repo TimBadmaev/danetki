@@ -1,0 +1,19 @@
+{
+  "name": "Данетки: 280 историй и игровые вечера",
+  "short_name": "Данетки",
+  "description": "8 сценариев игровых вечеров, 280 историй, 11 тем, семейный фильтр, подсказки, свои истории и офлайн-игра.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080f1c",
+  "theme_color": "#080f1c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
