@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /danetki/
+Sitemap: https://timbadmaev.github.io/danetki/sitemap.xml

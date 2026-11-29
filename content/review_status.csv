@@ -1,0 +1,281 @@
+id,category,level,editorial,sensitive,playtests,status
+1,"Логика и парадоксы",2,true,true,0,needs_playtest
+2,"Логика и парадоксы",3,false,true,0,needs_playtest
+3,"Жизнь и быт",2,true,false,0,needs_playtest
+4,"Природа и животные",1,true,true,0,needs_playtest
+5,"Путешествия",3,false,true,0,needs_playtest
+6,"Тайны и мистика",3,false,true,0,needs_playtest
+7,"Детективы",3,false,false,0,needs_playtest
+8,"Логика и парадоксы",2,false,true,0,needs_playtest
+9,"Путешествия",2,false,true,0,needs_playtest
+10,"Наука и техника",2,false,true,0,needs_playtest
+11,"Логика и парадоксы",3,false,false,0,needs_playtest
+12,"Юмор и абсурд",1,true,false,0,needs_playtest
+13,"Детективы",3,false,true,0,needs_playtest
+14,"Детективы",2,false,true,0,needs_playtest
+15,"Жизнь и быт",3,false,false,0,needs_playtest
+16,"Путешествия",3,false,false,0,needs_playtest
+17,"Жизнь и быт",1,true,false,0,needs_playtest
+18,"Юмор и абсурд",2,true,true,0,needs_playtest
+19,"Юмор и абсурд",1,true,false,0,needs_playtest
+20,"Юмор и абсурд",1,true,false,0,needs_playtest
+21,"Тайны и мистика",3,true,true,0,needs_playtest
+22,"Жизнь и быт",2,false,false,0,needs_playtest
+23,"Наука и техника",1,false,false,0,needs_playtest
+24,"Тайны и мистика",1,false,false,0,needs_playtest
+25,"Тайны и мистика",3,false,false,0,needs_playtest
+26,"Детективы",2,false,false,0,needs_playtest
+27,"Наука и техника",3,false,true,0,needs_playtest
+28,"Тайны и мистика",3,false,true,0,needs_playtest
+29,"Тайны и мистика",3,false,true,0,needs_playtest
+30,"Тайны и мистика",3,false,true,0,needs_playtest
+31,"Тайны и мистика",2,false,false,0,needs_playtest
+32,"Жизнь и быт",2,false,false,0,needs_playtest
+33,"Логика и парадоксы",3,false,false,0,needs_playtest
+34,"Юмор и абсурд",1,true,false,0,needs_playtest
+35,"Логика и парадоксы",1,true,false,0,needs_playtest
+36,"Детективы",3,false,true,0,needs_playtest
+37,"Юмор и абсурд",1,true,false,0,needs_playtest
+38,"Детективы",3,false,true,0,needs_playtest
+39,"Детективы",3,false,false,0,needs_playtest
+40,"Жизнь и быт",2,false,false,0,needs_playtest
+41,"Путешествия",1,true,false,0,needs_playtest
+42,"Путешествия",2,false,false,0,needs_playtest
+43,"Путешествия",2,false,false,0,needs_playtest
+44,"Путешествия",2,false,false,0,needs_playtest
+45,"Путешествия",3,false,false,0,needs_playtest
+46,"Путешествия",2,false,false,0,needs_playtest
+47,"Путешествия",3,false,false,0,needs_playtest
+48,"Детективы",1,true,false,0,needs_playtest
+49,"Детективы",1,true,false,0,needs_playtest
+50,"Детективы",3,false,false,0,needs_playtest
+51,"Детективы",2,false,false,0,needs_playtest
+52,"Детективы",3,false,false,0,needs_playtest
+53,"Детективы",3,false,false,0,needs_playtest
+54,"Детективы",1,false,false,0,needs_playtest
+55,"Наука и техника",3,true,false,0,needs_playtest
+56,"Наука и техника",2,false,false,0,needs_playtest
+57,"Наука и техника",2,false,false,0,needs_playtest
+58,"Наука и техника",3,false,false,0,needs_playtest
+59,"Наука и техника",1,true,false,0,needs_playtest
+60,"Путешествия",2,false,false,0,needs_playtest
+61,"Жизнь и быт",1,true,false,0,needs_playtest
+62,"Наука и техника",3,false,false,0,needs_playtest
+63,"Природа и животные",2,false,false,0,needs_playtest
+64,"Наука и техника",3,false,false,0,needs_playtest
+65,"Природа и животные",2,false,false,0,needs_playtest
+66,"Природа и животные",1,true,false,0,needs_playtest
+67,"Природа и животные",3,false,false,0,needs_playtest
+68,"Тайны и мистика",3,false,false,0,needs_playtest
+69,"Природа и животные",2,false,false,0,needs_playtest
+70,"Путешествия",2,false,false,0,needs_playtest
+71,"Наука и техника",3,false,false,0,needs_playtest
+72,"Природа и животные",3,false,false,0,needs_playtest
+73,"Тайны и мистика",2,false,false,0,needs_playtest
+74,"Наука и техника",2,false,false,0,needs_playtest
+75,"Юмор и абсурд",1,false,false,0,needs_playtest
+76,"Тайны и мистика",2,false,false,0,needs_playtest
+77,"Жизнь и быт",3,false,false,0,needs_playtest
+78,"Детективы",1,false,false,0,needs_playtest
+79,"Детективы",3,false,false,0,needs_playtest
+80,"Детективы",2,false,false,0,needs_playtest
+81,"Жизнь и быт",1,true,false,0,needs_playtest
+82,"Жизнь и быт",1,true,false,0,needs_playtest
+83,"Любовь и отношения",2,false,false,0,needs_playtest
+84,"Наука и техника",2,false,false,0,needs_playtest
+85,"Жизнь и быт",2,false,false,0,needs_playtest
+86,"Жизнь и быт",2,false,false,0,needs_playtest
+87,"Любовь и отношения",3,false,false,0,needs_playtest
+88,"Логика и парадоксы",2,false,false,0,needs_playtest
+89,"Юмор и абсурд",1,true,false,0,needs_playtest
+90,"Жизнь и быт",3,false,false,0,needs_playtest
+91,"Путешествия",3,false,false,0,needs_playtest
+92,"Юмор и абсурд",2,false,false,0,needs_playtest
+93,"Жизнь и быт",2,false,false,0,needs_playtest
+94,"Наука и техника",1,true,false,0,needs_playtest
+95,"Юмор и абсурд",2,false,false,0,needs_playtest
+96,"Юмор и абсурд",3,false,false,0,needs_playtest
+97,"Жизнь и быт",2,false,false,0,needs_playtest
+98,"Жизнь и быт",2,false,false,0,needs_playtest
+99,"Юмор и абсурд",1,true,false,0,needs_playtest
+100,"Жизнь и быт",3,false,false,0,needs_playtest
+101,"История",3,false,false,0,needs_playtest
+102,"История",2,false,false,0,needs_playtest
+103,"История",2,false,false,0,needs_playtest
+104,"История",2,false,false,0,needs_playtest
+105,"История",2,false,false,0,needs_playtest
+106,"История",2,false,false,0,needs_playtest
+107,"История",2,false,false,0,needs_playtest
+108,"История",1,true,false,0,needs_playtest
+109,"История",1,false,true,0,needs_playtest
+110,"История",2,false,false,0,needs_playtest
+111,"История",3,false,false,0,needs_playtest
+112,"История",1,false,true,0,needs_playtest
+113,"Мифы и легенды",2,false,false,0,needs_playtest
+114,"Мифы и легенды",1,true,false,0,needs_playtest
+115,"Мифы и легенды",1,false,false,0,needs_playtest
+116,"Мифы и легенды",1,false,false,0,needs_playtest
+117,"Мифы и легенды",2,false,true,0,needs_playtest
+118,"Мифы и легенды",1,false,false,0,needs_playtest
+119,"Мифы и легенды",1,false,true,0,needs_playtest
+120,"Мифы и легенды",1,true,false,0,needs_playtest
+121,"Мифы и легенды",1,false,false,0,needs_playtest
+122,"Мифы и легенды",3,false,false,0,needs_playtest
+123,"Мифы и легенды",1,false,true,0,needs_playtest
+124,"Мифы и легенды",1,false,true,0,needs_playtest
+125,"Любовь и отношения",2,false,false,0,needs_playtest
+126,"Любовь и отношения",2,false,false,0,needs_playtest
+127,"Любовь и отношения",2,false,false,0,needs_playtest
+128,"Любовь и отношения",1,false,true,0,needs_playtest
+129,"Любовь и отношения",2,false,false,0,needs_playtest
+130,"Любовь и отношения",2,false,false,0,needs_playtest
+131,"Любовь и отношения",1,true,false,0,needs_playtest
+132,"Любовь и отношения",2,false,false,0,needs_playtest
+133,"Любовь и отношения",1,false,false,0,needs_playtest
+134,"Любовь и отношения",1,false,false,0,needs_playtest
+135,"Любовь и отношения",1,false,false,0,needs_playtest
+136,"Любовь и отношения",2,false,false,0,needs_playtest
+137,"Тайны и мистика",2,false,false,0,needs_playtest
+138,"Тайны и мистика",1,true,false,0,needs_playtest
+139,"Тайны и мистика",2,true,false,0,needs_playtest
+140,"Тайны и мистика",1,false,false,0,needs_playtest
+141,"Тайны и мистика",2,true,false,0,needs_playtest
+142,"Тайны и мистика",2,false,false,0,needs_playtest
+143,"Тайны и мистика",1,true,false,0,needs_playtest
+144,"Тайны и мистика",1,true,false,0,needs_playtest
+145,"Тайны и мистика",1,true,true,0,needs_playtest
+146,"Тайны и мистика",3,false,false,0,needs_playtest
+147,"Тайны и мистика",3,false,false,0,needs_playtest
+148,"Тайны и мистика",1,false,false,0,needs_playtest
+149,"Детективы",3,false,false,0,needs_playtest
+150,"Детективы",1,false,false,0,needs_playtest
+151,"Детективы",2,false,false,0,needs_playtest
+152,"Детективы",3,false,false,0,needs_playtest
+153,"Детективы",2,false,false,0,needs_playtest
+154,"Детективы",1,false,false,0,needs_playtest
+155,"Детективы",2,false,false,0,needs_playtest
+156,"Детективы",2,false,false,0,needs_playtest
+157,"Юмор и абсурд",2,true,false,0,needs_playtest
+158,"Юмор и абсурд",1,false,false,0,needs_playtest
+159,"Юмор и абсурд",1,true,false,0,needs_playtest
+160,"Юмор и абсурд",2,false,false,0,needs_playtest
+161,"Юмор и абсурд",2,false,false,0,needs_playtest
+162,"Юмор и абсурд",2,false,false,0,needs_playtest
+163,"Юмор и абсурд",2,false,false,0,needs_playtest
+164,"Юмор и абсурд",2,false,false,0,needs_playtest
+165,"Жизнь и быт",2,false,false,0,needs_playtest
+166,"Жизнь и быт",1,false,false,0,needs_playtest
+167,"Жизнь и быт",3,false,false,0,needs_playtest
+168,"Жизнь и быт",2,false,false,0,needs_playtest
+169,"Жизнь и быт",1,true,false,0,needs_playtest
+170,"Жизнь и быт",1,false,false,0,needs_playtest
+171,"Путешествия",2,false,false,0,needs_playtest
+172,"Путешествия",2,false,false,0,needs_playtest
+173,"Путешествия",2,false,false,0,needs_playtest
+174,"Путешествия",1,false,false,0,needs_playtest
+175,"Наука и техника",3,false,false,0,needs_playtest
+176,"Наука и техника",2,false,false,0,needs_playtest
+177,"Наука и техника",3,false,false,0,needs_playtest
+178,"Природа и животные",1,true,false,0,needs_playtest
+179,"Природа и животные",2,false,false,0,needs_playtest
+180,"Природа и животные",1,true,false,0,needs_playtest
+181,"Логика и парадоксы",1,true,false,0,needs_playtest
+182,"Логика и парадоксы",1,true,false,0,needs_playtest
+183,"Логика и парадоксы",1,true,false,0,needs_playtest
+184,"Логика и парадоксы",2,false,false,0,needs_playtest
+185,"Тайны и мистика",2,false,false,0,needs_playtest
+186,"Тайны и мистика",3,false,false,0,needs_playtest
+187,"История",1,false,false,0,needs_playtest
+188,"История",1,false,false,0,needs_playtest
+189,"История",1,true,true,0,needs_playtest
+190,"История",1,false,false,0,needs_playtest
+191,"История",2,false,false,0,needs_playtest
+192,"История",2,false,false,0,needs_playtest
+193,"История",2,false,false,0,needs_playtest
+194,"История",2,false,false,0,needs_playtest
+195,"История",2,false,false,0,needs_playtest
+196,"История",3,false,false,0,needs_playtest
+197,"История",3,false,false,0,needs_playtest
+198,"История",3,false,true,0,needs_playtest
+199,"История",3,false,false,0,needs_playtest
+200,"Мифы и легенды",1,false,false,0,needs_playtest
+201,"Мифы и легенды",1,false,false,0,needs_playtest
+202,"Мифы и легенды",1,false,false,0,needs_playtest
+203,"Мифы и легенды",2,false,false,0,needs_playtest
+204,"Мифы и легенды",2,false,false,0,needs_playtest
+205,"Мифы и легенды",2,false,false,0,needs_playtest
+206,"Мифы и легенды",2,false,false,0,needs_playtest
+207,"Мифы и легенды",2,false,false,0,needs_playtest
+208,"Мифы и легенды",2,false,false,0,needs_playtest
+209,"Мифы и легенды",3,false,false,0,needs_playtest
+210,"Мифы и легенды",3,false,false,0,needs_playtest
+211,"Мифы и легенды",3,false,false,0,needs_playtest
+212,"Мифы и легенды",3,false,false,0,needs_playtest
+213,"Любовь и отношения",1,true,false,0,needs_playtest
+214,"Любовь и отношения",1,false,false,0,needs_playtest
+215,"Любовь и отношения",1,true,false,0,needs_playtest
+216,"Любовь и отношения",2,false,false,0,needs_playtest
+217,"Любовь и отношения",2,false,false,0,needs_playtest
+218,"Любовь и отношения",2,false,false,0,needs_playtest
+219,"Любовь и отношения",2,false,false,0,needs_playtest
+220,"Любовь и отношения",2,false,false,0,needs_playtest
+221,"Любовь и отношения",3,false,false,0,needs_playtest
+222,"Любовь и отношения",3,false,false,0,needs_playtest
+223,"Любовь и отношения",3,false,true,0,needs_playtest
+224,"Жизнь и быт",1,false,false,0,needs_playtest
+225,"Жизнь и быт",3,false,false,0,needs_playtest
+226,"Юмор и абсурд",1,true,false,0,needs_playtest
+227,"Юмор и абсурд",1,true,false,0,needs_playtest
+228,"Юмор и абсурд",2,false,false,0,needs_playtest
+229,"Юмор и абсурд",2,false,false,0,needs_playtest
+230,"Юмор и абсурд",3,false,false,0,needs_playtest
+231,"Путешествия",1,false,false,0,needs_playtest
+232,"Путешествия",1,false,false,0,needs_playtest
+233,"Путешествия",1,false,false,0,needs_playtest
+234,"Путешествия",2,false,false,0,needs_playtest
+235,"Путешествия",2,false,false,0,needs_playtest
+236,"Путешествия",2,false,false,0,needs_playtest
+237,"Путешествия",3,false,false,0,needs_playtest
+238,"Путешествия",3,false,false,0,needs_playtest
+239,"Наука и техника",1,true,false,0,needs_playtest
+240,"Наука и техника",1,false,false,0,needs_playtest
+241,"Наука и техника",2,false,false,0,needs_playtest
+242,"Наука и техника",2,false,false,0,needs_playtest
+243,"Наука и техника",2,false,false,0,needs_playtest
+244,"Наука и техника",2,false,false,0,needs_playtest
+245,"Наука и техника",3,false,false,0,needs_playtest
+246,"Наука и техника",3,false,false,0,needs_playtest
+247,"Природа и животные",1,true,false,0,needs_playtest
+248,"Природа и животные",1,false,false,0,needs_playtest
+249,"Природа и животные",1,false,false,0,needs_playtest
+250,"Природа и животные",1,true,false,0,needs_playtest
+251,"Природа и животные",1,true,false,0,needs_playtest
+252,"Природа и животные",2,false,true,0,needs_playtest
+253,"Природа и животные",2,false,false,0,needs_playtest
+254,"Природа и животные",2,false,false,0,needs_playtest
+255,"Природа и животные",2,false,true,0,needs_playtest
+256,"Природа и животные",2,false,false,0,needs_playtest
+257,"Природа и животные",3,false,false,0,needs_playtest
+258,"Природа и животные",3,false,false,0,needs_playtest
+259,"Природа и животные",3,false,false,0,needs_playtest
+260,"Природа и животные",3,false,false,0,needs_playtest
+261,"Природа и животные",3,false,false,0,needs_playtest
+262,"Логика и парадоксы",1,true,false,0,needs_playtest
+263,"Логика и парадоксы",1,true,false,0,needs_playtest
+264,"Логика и парадоксы",1,true,false,0,needs_playtest
+265,"Логика и парадоксы",1,false,false,0,needs_playtest
+266,"Логика и парадоксы",1,false,false,0,needs_playtest
+267,"Логика и парадоксы",2,true,false,0,needs_playtest
+268,"Логика и парадоксы",2,true,false,0,needs_playtest
+269,"Логика и парадоксы",2,false,false,0,needs_playtest
+270,"Логика и парадоксы",2,true,false,0,needs_playtest
+271,"Логика и парадоксы",2,false,false,0,needs_playtest
+272,"Логика и парадоксы",3,false,false,0,needs_playtest
+273,"Логика и парадоксы",3,false,false,0,needs_playtest
+274,"Логика и парадоксы",1,true,false,0,needs_playtest
+275,"Логика и парадоксы",3,false,false,0,needs_playtest
+276,"Бонусный сериал",1,true,false,0,needs_playtest
+277,"Бонусный сериал",1,true,false,0,needs_playtest
+278,"Бонусный сериал",2,true,false,0,needs_playtest
+279,"Бонусный сериал",2,true,false,0,needs_playtest
+280,"Бонусный сериал",3,true,false,0,needs_playtest

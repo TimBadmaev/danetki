@@ -1,18 +1,23 @@
-name: Validate Danetki
-
+name: Quality gates (Danetki)
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate 280 stories and PWA
+      - name: Verify content and public asset references
         run: python3 tests/validate.py
+      - name: Check browser JavaScript syntax
+        run: |
+          for f in data/stories.js app/*.js; do node --check "$f"; done
+      - name: Run browser smoke tests
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 tests/test_e2e.py

@@ -1,25 +1,42 @@
+"""Validate released story content, PWA asset dependencies and links.
+We intentionally never claim structural checks replace human playtesting.
+"""
 from pathlib import Path
-import json, re
 from collections import Counter
-
-root = Path(__file__).resolve().parent.parent
-stories = json.loads((root/'stories.json').read_text(encoding='utf-8'))
-assert isinstance(stories, list) and len(stories) == 280, 'Expected 280 stories'
-ids = [s['id'] for s in stories]
-assert ids == list(range(1,281)), 'Story IDs must be stable and sequential'
-assert len({s['title'].casefold() for s in stories}) == 280, 'Duplicate titles'
-assert all(isinstance(s['story'],str) and s['story'].strip().endswith('?') for s in stories)
-assert all(s['solution'].strip() and len(s['hints'])==2 and len(s['qa'])>0 for s in stories)
-counts = Counter(s['cat'] for s in stories)
-assert sorted(counts.values()) == [5]+[25]*11, counts
-html=(root/'index.html').read_text(encoding='utf-8')
-sw=(root/'sw.js').read_text(encoding='utf-8')
-assert 'const STORIES=' in html
-assert 'https://timbadmaev.github.io/Sanya-Travel-Guide/danetki/' not in html
+import json,re,sys
+R=Path(__file__).resolve().parent.parent
+stories=json.loads((R/'stories.json').read_text(encoding='utf8'))
+assert len(stories)==280, f'Expected 280 stories, got {len(stories)}'
+assert [s['id'] for s in stories]==list(range(1,281)), 'IDs changed, this would break saved progress'
+assert len(set(s['title'].casefold().strip() for s in stories))==280,'Duplicate titles'
+assert all(s['story'].strip().endswith('?') and len(s['story'])>=20 for s in stories)
+assert all(len(s['solution'].strip())>=20 for s in stories)
+assert all(len(s['hints'])==2 and all(x.strip() for x in s['hints']) for s in stories)
+assert all(s['level'] in (1,2,3) for s in stories)
+assert all(s['qa'] and all('q' in q and 'a' in q and q['a'] in ('Да','Нет','Неважно','Не имеет значения') for q in s['qa']) for s in stories)
+assert all(isinstance(s['sensitive'],bool) and isinstance(s['editorial'],bool) for s in stories)
+assert sorted(Counter(s['cat'] for s in stories).values())==[5]+[25]*11
+assert sum(s.get('editorial',False) for s in stories)>=60
+assert not any('цвет одежды' in q['q'].lower() for s in stories for q in s['qa']),'Repeated irrelevant question'
+js=(R/'data/stories.js').read_text(encoding='utf8')
+assert js.startswith('/* GENERATED from stories.json: do not edit by hand. */\nconst STORIES=')
+assert json.loads(js.split('const STORIES=',1)[1].rstrip().rstrip(';'))==stories,'Generated JS is out of sync'
+html=(R/'index.html').read_text(encoding='utf8')
+assert 'const STORIES=' not in html,'Story data should not be embedded'
+assert html.count('<script src=')==5
 assert 'https://timbadmaev.github.io/danetki/' in html
-m=re.search(r"const CACHE = '([^']+)'",sw)
-assert m and m.group(1)=='standalone-danetki-v6-20261129'
-assert "const APP_CACHE_VERSION='standalone-danetki-v6-20261129'" in html
-for name in ['manifest.webmanifest','icon.svg','.nojekyll']:
- assert (root/name).exists(),name
-print('PASS: 280 stories, 11 x 25 + 5, unique IDs, PWA and standalone URLs')
+assert 'Sanya-Travel-Guide/danetki' not in html
+assert 'rel="canonical"' in html
+sw=(R/'sw.js').read_text(encoding='utf8')
+cache=re.search(r"const CACHE = '([^']+)'",sw)
+version=re.search(r"const APP_CACHE_VERSION='([^']+)'",(R/'app/core.js').read_text(encoding='utf8'))
+assert cache and version and cache.group(1)==version.group(1)
+for name in ['styles/main.css','data/stories.js','app/core.js','app/features.js','app/engagement.js','app/diagnostics.js','manifest.webmanifest','icon.svg','privacy.html','sitemap.xml','robots.txt','assets/social-card.png','.nojekyll']:
+ assert (R/name).exists(),name
+for match in re.findall(r'''(?:href|src)="(\./[^"#]+)"''',html):
+ assert (R/match[2:]).exists(),match
+for part in ['init','index']:
+ pass
+assert len(list((R/'topics').glob('*/index.html')))==11
+assert (R/'topics/index.html').exists()
+print('PASS v7: 280 stable stories, categories, authored JS, PWA, SEO pages, assets and content checks')

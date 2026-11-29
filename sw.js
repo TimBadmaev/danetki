@@ -1,15 +1,33 @@
-// Данетки 6.0: independent PWA cache, with automatic network refresh and offline fallback.
-const CACHE = 'standalone-danetki-v6-20261129';
-const ASSETS = ['./','./index.html','./manifest.webmanifest','./icon.svg'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('standalone-danetki-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')self.skipWaiting()});
-self.addEventListener('fetch',e=>{
- const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return;
- const path=new URL(r.url).pathname;
- if(path.endsWith('/danetki/sw.js')){e.respondWith(fetch(r));return}
- if(r.mode==='navigate'){
-  e.respondWith(fetch(r).then(response=>{if(response.ok){const copy=response.clone();caches.open(CACHE).then(c=>c.put('./index.html',copy)).catch(()=>{});}return response}).catch(()=>caches.open(CACHE).then(c=>c.match('./index.html'))));return;
+// Данетки 7.0: независимый офлайн-кэш (обновление не удаляет localStorage).
+const CACHE = 'standalone-danetki-v7-20261129';
+const ASSETS = ['./', './index.html', './styles/main.css', './data/stories.js',
+ './app/core.js', './app/features.js', './app/engagement.js',
+ './app/diagnostics.js', './manifest.webmanifest', './icon.svg', './assets/social-card.png'];
+self.addEventListener('install', event => {
+ event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+ event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('standalone-danetki-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+});
+self.addEventListener('message', event => {
+ if(event.data?.type==='SKIP_WAITING') self.skipWaiting();
+});
+self.addEventListener('fetch', event => {
+ const req=event.request;
+ if(req.method!=='GET') return;
+ const url=new URL(req.url);
+ if(url.origin!==self.location.origin || !url.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
+ if(url.pathname.endsWith('/sw.js')) {event.respondWith(fetch(req,{cache:'no-store'}));return;}
+ if(req.mode==='navigate') {
+  event.respondWith(fetch(req).then(async response=>{
+   if(response.ok && (url.pathname.endsWith('/danetki/') || url.pathname.endsWith('/danetki/index.html'))) {
+    const c=await caches.open(CACHE);await c.put('./index.html', response.clone());
+   }
+   return response;
+  }).catch(async()=>{
+   const cache=await caches.open(CACHE);
+   return await cache.match(req,{ignoreSearch:true}) || await cache.match('./index.html');
+  }));return;
  }
- e.respondWith(caches.match(r,{ignoreSearch:true}).then(hit=>hit||fetch(r)));
+ event.respondWith(caches.match(req,{ignoreSearch:true}).then(hit=>hit||fetch(req)));
 });
