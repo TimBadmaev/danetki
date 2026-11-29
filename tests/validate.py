@@ -40,7 +40,10 @@ for part in ['init','index']:
 # Preset packs must not turn suddenly grim or more difficult and then easy again.
 features=(R/'app/features.js').read_text(encoding='utf8')
 byid={s['id']:s for s in stories}
-for mode, raw in re.findall(r"\\{id:'([^']+)',emoji:.*?,name:.*?,desc:.*?,minutes:\\d+,ids:\\[([^]]+)\\]", features):
+for block in features.split("{id:'")[1:]:
+ mode=block.split("'",1)[0]
+ if 'ids:[' not in block: continue
+ raw=block.split('ids:[',1)[1].split(']',1)[0]
  ids=[int(x) for x in raw.split(',')]
  levels=[byid[i]['level'] for i in ids]
  assert levels==sorted(levels), f'Nonprogressive pack: {mode} {levels}'
